@@ -25,11 +25,11 @@ except:
 
 #PATH = f"{os.environ.get('AUX_DIR', os.environ.get('HOME'))}/.Global21cmLSTM/"
 PATH = '/projects/jodo2960/beam_weighted_foreground/'
-model_save_path_foreground1 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST1_21cmLSTM_3layer.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
-model_save_path_foreground2 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST2_21cmLSTM_3layer.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
-model_save_path_foreground3 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST3_21cmLSTM_3layer.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
-model_save_path_foreground4 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST4_21cmLSTM_3layer.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
-model_save_path_foreground5 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST5_21cmLSTM_3layer.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
+model_save_path_foreground1 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST1_21cmLSTM_3layer_new.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
+model_save_path_foreground2 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST2_21cmLSTM_3layer_new.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
+model_save_path_foreground3 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST3_21cmLSTM_3layer_new.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
+model_save_path_foreground4 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST4_21cmLSTM_3layer_new.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
+model_save_path_foreground5 = PATH+"models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST5_21cmLSTM_3layer_new.h5" #emulator_foreground_beam_10regions_meansub_21cmLSTM_3layer #emulator_foreground_beam_meansub_21cmLSTM_3layer
 
 class predict_foreground1(LoadableModel):
 	def __init__(self, parameters, model_path=model_save_path_foreground1):
@@ -38,7 +38,7 @@ class predict_foreground1(LoadableModel):
     			list of parameters to accept as input
        		model_path : str
 	 		The path to the saved 21cmLSTM model instance
-    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST1_21cmLSTM_3layer.h5'
+    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST1_21cmLSTM_3layer_new.h5'
        		'''
 		self.parameters = parameters
 		self.model_path = model_path
@@ -79,7 +79,7 @@ class predict_foreground2(LoadableModel):
     			list of parameters to accept as input
        		model_path : str
 	 		The path to the saved 21cmLSTM model instance
-    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST2_21cmLSTM_3layer.h5'
+    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST2_21cmLSTM_3layer_new.h5'
        		'''
 		self.parameters = parameters
 		self.model_path = model_path
@@ -120,7 +120,7 @@ class predict_foreground3(LoadableModel):
     			list of parameters to accept as input
        		model_path : str
 	 		The path to the saved 21cmLSTM model instance
-    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST3_21cmLSTM_3layer.h5'
+    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST3_21cmLSTM_3layer_new.h5'
        		'''
 		self.parameters = parameters
 		self.model_path = model_path
@@ -161,7 +161,7 @@ class predict_foreground4(LoadableModel):
     			list of parameters to accept as input
        		model_path : str
 	 		The path to the saved 21cmLSTM model instance
-    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST4_21cmLSTM_3layer.h5'
+    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST4_21cmLSTM_3layer_new.h5'
        		'''
 		self.parameters = parameters
 		self.model_path = model_path
@@ -202,7 +202,7 @@ class predict_foreground5(LoadableModel):
     			list of parameters to accept as input
        		model_path : str
 	 		The path to the saved 21cmLSTM model instance
-    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST5_21cmLSTM_3layer.h5'
+    			Default: '/projects/jodo2960/beam_weighted_foreground/models/emulator_foreground_beam_4regions_spectralindex_meansub_full_LST5_21cmLSTM_3layer_new.h5'
        		'''
 		self.parameters = parameters
 		self.model_path = model_path
