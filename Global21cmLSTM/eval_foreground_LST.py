@@ -369,7 +369,7 @@ class evaluate_foreground6():
         else:
             return emulated_spectra
 
-class evaluate_foreground6():
+class evaluate_foreground7():
     def __init__(self, **kwargs):
         for key, values in kwargs.items():
             if key not in set(['model_path', 'model']):
@@ -427,7 +427,7 @@ class evaluate_foreground6():
         else:
             return emulated_spectra
 
-class evaluate_foreground6():
+class evaluate_foreground8():
     def __init__(self, **kwargs):
         for key, values in kwargs.items():
             if key not in set(['model_path', 'model']):
@@ -485,7 +485,7 @@ class evaluate_foreground6():
         else:
             return emulated_spectra
 
-class evaluate_foreground6():
+class evaluate_foreground9():
     def __init__(self, **kwargs):
         for key, values in kwargs.items():
             if key not in set(['model_path', 'model']):
@@ -543,7 +543,7 @@ class evaluate_foreground6():
         else:
             return emulated_spectra
 
-class evaluate_foreground6():
+class evaluate_foreground10():
     def __init__(self, **kwargs):
         for key, values in kwargs.items():
             if key not in set(['model_path', 'model']):
